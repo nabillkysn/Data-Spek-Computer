@@ -680,3 +680,4 @@ memakai SQLite browser (`sqlite3.wasm`) sehingga tidak bergantung pada API terse
 > otomatis berawalan **K / L / P** dengan nomor 3 digit. Seluruh kode lolos `dart analyze` (No  
 > issues) dan 19 pengujian otomatis.
 
+**© 2026 Kaysan Tech (KT). Dikembangkan oleh Kaysan Tech**
